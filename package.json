@@ -23,7 +23,7 @@
     "themes:preview": "electron scripts/theme-sheet.cjs theme-sheet.png"
   },
   "dependencies": {
-    "node-hid": "3.4.0"
+    "node-hid": "3.5.0"
   },
   "devDependencies": {
     "@eslint/js": "10.0.1",
